@@ -1,0 +1,1 @@
+Here we outline some of the tools used in this project and how they were installed. We also document some of the errors we encountered during our installation:
