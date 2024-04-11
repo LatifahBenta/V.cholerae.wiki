@@ -1,1 +1,1 @@
-Here we outline some of the tools used in this project and how they were installed. We also document some of the errors we encountered during our installation:
+In this section, we present the tools utilized in the project along with the installation procedures. Additionally, we highlight encountered errors during the installation process.
