@@ -14,6 +14,20 @@ In this section, we present the tools utilized in the project along with the ins
 ### Usage
 - To run ABRicate use the script;
 
+
+```
+#!/bin/bash
+
+# Loop through files matching the pattern GCA_*_genomic.fna.gz
+for file in GCA_*_genomic.fna.gz; do
+    # Run abricate with the specified database on each file and append the output file
+    abricate --db resfinder "$file" >> AMR__resfinder.tab
+done
+```
+
+
+
+
 ## 2. pubMLST
 pubMLST is a website that hosts a collection of open-access, curated  databases, for characterising isolates with typing schemes.
 
@@ -31,13 +45,3 @@ pubMLST is highly interactive and easy to use.
  
 1. On your browser 
 
-
-```
-#!/bin/bash
-
-# Loop through files matching the pattern GCA_*_genomic.fna.gz
-for file in GCA_*_genomic.fna.gz; do
-    # Run abricate with the specified database on each file and append the output file
-    abricate --db resfinder "$file" >> AMR__resfinder.tab
-done
-```
