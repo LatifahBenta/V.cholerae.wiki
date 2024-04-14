@@ -14,6 +14,24 @@ In this section, we present the tools utilized in the project along with the ins
 ### Usage
 - To run ABRicate use the script;
 
+## 2. pubMLST
+pubMLST is a website that hosts a collection of open-access, curated  databases, for characterising isolates with typing schemes.
+
+For our pilot run we used pubMLST for strain typing.
+
+# How to use pubMLST for straintyping
+
+pubMLST is highly interactive and easy to use.
+
+1. On your browser, type in pubMLST
+2.On the Homepage select the organisms tab
+3. Choose *V. cholerae* as your organism of choice
+4. You can drag and drop your sequences or copy and paste them.
+
+ 
+1. On your browser 
+
+
 ```
 #!/bin/bash
 
