@@ -41,7 +41,7 @@ pubMLST is highly interactive and easy to use.
 2.On the Homepage select the organisms tab
 3. Choose *V. cholerae* as your organism of choice
 4. You can drag and drop your sequences or copy and paste them.
+5. Then submit your sequence
 
  
-1. On your browser 
 
