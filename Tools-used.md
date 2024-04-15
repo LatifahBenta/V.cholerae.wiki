@@ -39,7 +39,7 @@ pubMLST is highly interactive and easy to use.
 
 1. On your browser, type in pubMLST
 
-2.On the Homepage select the organisms tab
+2. On the Homepage select the organisms tab
 
 3. Choose *V. cholerae* as your organism of choice
 
