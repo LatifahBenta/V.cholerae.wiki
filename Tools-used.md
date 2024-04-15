@@ -43,5 +43,7 @@ pubMLST is highly interactive and easy to use.
 4. You can drag and drop your sequences or copy and paste them.
 5. Then submit your sequence
 
+The sequences that we strain typed are found on the homepage of this repository. For the pilot run we used ten sequences.
+
  
 
