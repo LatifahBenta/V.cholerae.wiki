@@ -38,9 +38,13 @@ For our pilot run we used pubMLST for strain typing.
 pubMLST is highly interactive and easy to use.
 
 1. On your browser, type in pubMLST
+
 2.On the Homepage select the organisms tab
+
 3. Choose *V. cholerae* as your organism of choice
+
 4. You can drag and drop your sequences or copy and paste them.
+
 5. Then submit your sequence
 
 The sequences that we strain typed are found on the homepage of this repository. For the pilot run we used ten sequences.
