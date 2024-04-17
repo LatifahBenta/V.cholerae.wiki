@@ -15,6 +15,7 @@ In this section, we present the tools utilized in the project along with the ins
 - To run ABRicate use the script;
 
 
+
 ```
 #!/bin/bash
 
@@ -62,6 +63,33 @@ After creating an environment for parsnp, you can install it by running the foll
 # Running parsnp
 
 Use the following script to run parsnp
+
+```
+!/bin/bash
+
+# Define paths and variables
+INPUT_DIR="/home/administrator/Documents/V.cholerae/Pilotseq"
+OUTPUT_DIR="/home/administrator/Documents/V.cholerae/parsnp"
+REF_SEQ="/home/administrator/Documents/V.cholerae/REFSEQ/GCA_001292745.1/GCA_001292745.1_V._cholerae_116-17b_genomic.fna"
+THREADS=4
+
+# Step 1: Run parsnp to align genomes
+parsnp -r "$REF_SEQ" -d "$INPUT_DIR" -o "$OUTPUT_DIR" -p "$THREADS"
+
+# Check if parsnp was successful and output file exists
+if [ -f "$OUTPUT_DIR/parsnp.xmfa" ]; then
+    # Step 2: Generate SNP matrix
+    harvesttools -i "$OUTPUT_DIR/parsnp.xmfa" -v -c
+
+    # Check if harvesttools was successful and output file exists
+    if [ -f "$OUTPUT_DIR/core.snp" ]; then
+        # Step 3: Construct phylogenetic tree
+        fasttree -nt -gtr < "$OUTPUT_DIR/core.snp" > "$OUTPUT_DIR/tree.nwk"
+    else
+        echo "Error: core.snp file not found after running harvesttools."
+    fi
+else
+ ```
 
  
 
