@@ -53,5 +53,15 @@ The sequences that we strain typed are found on the homepage of this repository.
 
 Parsnp is a commandline tool used for efficient microbial core genome alignment and Single Nucleotide Polymorphism (SNP) detection.
 
+# Installation.
+
+After creating an environment for parsnp, you can install it by running the following code
+
+`conda install -Bioconda parsnp`
+
+# Running parsnp
+
+Use the following script to run parsnp
+
  
 
