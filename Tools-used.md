@@ -50,7 +50,7 @@ pubMLST is highly interactive and easy to use.
 
 The sequences that we strain typed are found on the homepage of this repository. For the pilot run we used ten sequences.
 
-## Parsnp.
+## 3.Parsnp.
 
 Parsnp is a commandline tool used for efficient microbial core genome alignment and Single Nucleotide Polymorphism (SNP) detection.
 
