@@ -34,7 +34,7 @@ pubMLST is a website that hosts a collection of open-access, curated  databases,
 
 For our pilot run we used pubMLST for strain typing.
 
-# How to use pubMLST for straintyping
+### How to use pubMLST for straintyping
 
 pubMLST is highly interactive and easy to use.
 
@@ -54,13 +54,13 @@ The sequences that we strain typed are found on the homepage of this repository.
 
 Parsnp is a commandline tool used for microbial core genome alignment and Single Nucleotide Polymorphism (SNP) detection.
 
-# Installation.
+### Installation.
 
 After creating an environment for parsnp, you can install it by running the following code
 
 `conda install -Bioconda parsnp`
 
-# Usage
+### Usage
 
 Use the following script to run parsnp
 
