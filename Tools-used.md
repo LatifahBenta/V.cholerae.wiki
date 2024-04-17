@@ -60,7 +60,7 @@ After creating an environment for parsnp, you can install it by running the foll
 
 `conda install -Bioconda parsnp`
 
-# Running parsnp
+# Usage
 
 Use the following script to run parsnp
 
