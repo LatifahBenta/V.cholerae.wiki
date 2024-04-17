@@ -52,7 +52,7 @@ The sequences that we strain typed are found on the homepage of this repository.
 
 ## 3.Parsnp.
 
-Parsnp is a commandline tool used for efficient microbial core genome alignment and Single Nucleotide Polymorphism (SNP) detection.
+Parsnp is a commandline tool used for microbial core genome alignment and Single Nucleotide Polymorphism (SNP) detection.
 
 # Installation.
 
@@ -90,6 +90,6 @@ if [ -f "$OUTPUT_DIR/parsnp.xmfa" ]; then
     fi
 else
  ```
-
+Interactive Tree of Life (iTOL) was used to visualize the phylogenetic tree that was generated from this data.
  
 
