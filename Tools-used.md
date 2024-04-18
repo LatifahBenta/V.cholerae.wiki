@@ -137,16 +137,16 @@ This is the script we used to run our sequences
 #!/bin/bash
 
 #Output file
-output_file="Pilot_mlst2.csv"
+output_file="Pilot_mlst.csv"
 #Header for CSV file
 echo "Sequences, ST, Allele Profiles" > "output_file"
 
 for i in *.fna
 do
-mlst $i --scheme vcholerae_2 >> $output_file
+mlst $i >> $output_file
 done
 ```
-The results for this are found in the results folder under **Strain typing**
+The results for this is found in the results folder under **Strain typing**
 
  
 
