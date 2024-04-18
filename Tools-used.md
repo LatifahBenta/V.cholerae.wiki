@@ -20,11 +20,39 @@ In this section, we present the tools utilized in the project along with the ins
 ```
 #!/bin/bash
 
-# Loop through files matching the pattern GCA_*_genomic.fna.gz
-for file in GCA_*_genomic.fna.gz; do
-    # Run abricate with the specified database on each file and append the output file
-    abricate --db vfdb "$file" >> AMR__resfinder.tab
+# Define input/output files
+input_dir="/home/administrator/projects/v.cholerae"
+output_dir="/home/administrator/projects/v.cholerae/virulence_screening_results"
+database="vfdb"
+
+# Create the output directory if it doesn't exist
+mkdir -p $output_dir
+
+# Initialize array to store tab filenames
+tab_files=()
+
+# Loop through input files in the directory
+
+for input_file in $input_dir/*.fna; do
+    # Extract file name without extension
+    filename=$(basename -- "$input_file")
+    filename_no_ext="${filename%.*}"
+
+    # Run Abricate
+    abricate --db $database $input_file > "$output_dir/$filename_no_ext.results.csv"
+
+    # Store tab filename for combining results step
+    tab_files+=("$output_dir/$filename_no_ext.results.csv")
+
+    # Display completion message
+    echo "Virulence genes screening completed for $filename"
 done
+
+# Combine results and save to a CSV file
+abricate --summary "${tab_files[@]}" > "$output_dir/combined_results.csv"
+
+
+echo "All files processed. Results saved in $output_dir"
 ```
 
 
