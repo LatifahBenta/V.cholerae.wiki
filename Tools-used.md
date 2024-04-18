@@ -146,7 +146,7 @@ do
 mlst $i --scheme vcholerae_2 >> $output_file
 done
 ```
-The results for this are found in the results folder under *Strain typing*
+The results for this are found in the results folder under **Strain typing**
 
  
 
