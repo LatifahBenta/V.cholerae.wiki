@@ -125,6 +125,8 @@ You can view these tree in the results folder under *Phylogenetics*.
 ## 4. Multilocus Sequence Typing (MLST).
 An unambiguous procedure for characterizing isolates of bacterial species using the sequences of internal fragments of usually seven house-keeping genes.
 
+This is a command-line tool.
+
 ### Installation.
 
 `conda install -c conda-forge -c bioconda -c default mlst`
