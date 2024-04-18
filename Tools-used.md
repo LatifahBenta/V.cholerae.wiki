@@ -120,5 +120,33 @@ if [ -f "$OUTPUT_DIR/parsnp.xmfa" ]; then
 else
  ```
 Interactive Tree of Life (iTOL) was used to visualize the phylogenetic tree that was generated from this data.
+You can view these tree in the results folder under *Phylogenetics*. 
+
+## 4. Multilocus Sequence Typing (MLST).
+An unambiguous procedure for characterizing isolates of bacterial species using the sequences of internal fragments of usually seven house-keeping genes.
+
+### Installation.
+
+`conda install -c conda-forge -c bioconda -c default mlst`
+
+### Usage.
+
+This is the script we used to run our sequences 
+
+```
+#!/bin/bash
+
+#Output file
+output_file="Pilot_mlst2.csv"
+#Header for CSV file
+echo "Sequences, ST, Allele Profiles" > "output_file"
+
+for i in *.fna
+do
+mlst $i --scheme vcholerae_2 >> $output_file
+done
+```
+The results for this are found in the results folder under *Strain typing*
+
  
 
