@@ -16,43 +16,29 @@ In this section, we present the tools utilized in the project along with the ins
 - To run ABRicate use the script;
 
 
-
 ```
 #!/bin/bash
 
 # Define input/output files
 input_dir="/home/administrator/projects/v.cholerae"
-output_dir="/home/administrator/projects/v.cholerae/virulence_screening_results"
+output_dir="/home/administrator/projects/v.cholerae"
 database="vfdb"
 
 # Create the output directory if it doesn't exist
-mkdir -p $output_dir
+mkdir -p "$output_dir"
 
-# Initialize array to store tab filenames
-tab_files=()
-
-# Loop through input files in the directory
-
-for input_file in $input_dir/*.fna; do
-    # Extract file name without extension
-    filename=$(basename -- "$input_file")
-    filename_no_ext="${filename%.*}"
-
-    # Run Abricate
-    abricate --db $database $input_file > "$output_dir/$filename_no_ext.results.csv"
-
-    # Store tab filename for combining results step
-    tab_files+=("$output_dir/$filename_no_ext.results.csv")
-
-    # Display completion message
-    echo "Virulence genes screening completed for $filename"
+# Run Abricate for each file 
+for file in "$input_dir"/GCA_*_genomic.fna; do
+    abricate --db "$database" "$file" >> "$output_dir/virulence_factors_fullresults.csv"
+    echo "Virulence genes screening completed for $file"
 done
 
 # Combine results and save to a CSV file
-abricate --summary "${tab_files[@]}" > "$output_dir/combined_results.csv"
-
+abricate --summary "$output_dir/virulence_factors_fullresults.csv" > "$output_dir/combined_virulence_results.csv"
 
 echo "All files processed. Results saved in $output_dir"
+
+
 ```
 
 
